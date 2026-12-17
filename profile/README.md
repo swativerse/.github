@@ -39,7 +39,7 @@ included) is being prepared and will be published here.
 
 ```r
 # install.packages("remotes")
-remotes::install_github("swativerse/SWATfarmR")
+remotes::install_github("swativerse/SWATfarmR", ref = remotes::github_release())
 ```
 
 Replace `SWATfarmR` with the package you need.
